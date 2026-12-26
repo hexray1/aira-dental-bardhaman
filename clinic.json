@@ -1,0 +1,243 @@
+{
+ "slug": "aira-dental-bardhaman",
+ "name": "AIRA Multi-Speciality Dental Clinic",
+ "short_name": "AIRA Dental",
+ "brand_mark": "A",
+ "tagline": "Multi-Speciality Dental Clinic · Bardhaman",
+ "city": "Bardhaman",
+ "area": "Powerhouse Para, Sarada Pally",
+ "state": "West Bengal",
+ "pincode": "713103",
+ "address": "Dr Kaushik Lahiri's Skin Clinic, Frazer Avenue, Powerhouse Para, Sarada Pally, opposite Burdwan Dental College and Hospital, Bardhaman, West Bengal 713103",
+ "landmark": "Opposite Burdwan Dental College and Hospital, Powerhouse Para.",
+ "phone_display": "098047 49484",
+ "phone_tel": "+919804749484",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 361,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=AIRA+Multi-Speciality+Dental+Clinic+Bardhaman",
+ "maps_embed": null,
+ "site_url": "https://aira-dental-bardhaman.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 2:00 PM, 5:30 – 8:30 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "10:00 AM – 2:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–2 PM & 5:30–8:30 PM · Sun 10 AM–2 PM",
+ "open_hours": {
+  "0": [
+   [
+    10,
+    14
+   ]
+  ],
+  "1": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ],
+  "2": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ],
+  "3": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ],
+  "4": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ],
+  "5": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ],
+  "6": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    20.5
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. MD Amdadul Hoque",
+  "role": "Dental Surgeon",
+  "qualifications": "BDS (WBUHS), MBA-PS (HHM), CU",
+  "bio": [
+   "Dr. MD Amdadul Hoque leads AIRA Multi-Speciality Dental Clinic at Powerhouse Para, Bardhaman, opposite Burdwan Dental College and Hospital. Patients on public listings repeatedly describe his root canal and extraction work as gentle, precise and clearly explained.",
+   "The clinic's own posts list advanced dental care, root canal treatment, orthodontic treatment, zirconia crown and bridge work and preventive dentistry among its services."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Zirconia Crowns & Bridges",
+   "Orthodontic Treatment",
+   "Preventive Dentistry"
+  ]
+ },
+ "languages": [
+  "Bengali",
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "braces-aligners",
+  "crowns-bridges",
+  "cleaning-whitening",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Wheelchair-accessible entrance",
+  "Wheelchair-accessible car park",
+  "Appointments recommended"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#b4233a",
+  "accent_d": "#8f1c2e",
+  "accent_soft": "#fae8eb",
+  "ink": "#2b0d13",
+  "ink_2": "#40141d",
+  "glow": "rgba(180,35,58,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-03.jpg",
+  "doctor": "real-04.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-05.jpg",
+   "real-04.jpg",
+   "real-02.jpg",
+   "3845624.jpg",
+   "4269361.jpg",
+   "3845125.jpg",
+   "6627562.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Multi-speciality dentistry in *Bardhaman*",
+   "opposite the dental college"
+  ],
+  "hero_sub": "AIRA Multi-Speciality Dental Clinic at Powerhouse Para brings personalised treatment plans, detailed answers and gentle hands together — so you know exactly what your smile needs before treatment begins.",
+  "why_intro": "Why Bardhaman patients choose AIRA",
+  "why_points": [
+   [
+    "Personalised plans",
+    "Treatment is planned around your needs, with recommendations discussed openly before anything starts."
+   ],
+   [
+    "Detailed answers",
+    "Questions are answered in detail, so you can feel confident about every step of your care."
+   ],
+   [
+    "Gentle, precise hands",
+    "Public reviews praise painless extractions and root canal work done with exceptional skill and care."
+   ],
+   [
+    "Easy to reach",
+    "Right opposite Burdwan Dental College and Hospital at Powerhouse Para, open morning and evening."
+   ]
+  ],
+  "about_intro": "A multi-speciality clinic in the heart of Bardhaman",
+  "about_paras": [
+   "AIRA Multi-Speciality Dental Clinic serves patients from Bardhaman and Burdwan from its chamber at Dr Kaushik Lahiri's Skin Clinic, Frazer Avenue, Powerhouse Para — directly opposite Burdwan Dental College and Hospital.",
+   "The clinic describes its approach simply: personalised treatment plans based on your needs, an open discussion of recommendations, and detailed answers to all your questions. Its listed services span advanced dental care, root canal treatment, orthodontic treatment, zirconia crowns and bridges and preventive dentistry."
+  ],
+  "doctor_intro": "Dr. MD Amdadul Hoque is known among patients for humble, skilful treatment — from painless wisdom-tooth extraction to root canal work patients call awesome.",
+  "journey_intro": "From first call to final smile, every visit at AIRA is planned around comfort and clarity.",
+  "reviews_intro": "Real words from AIRA patients on public listings.",
+  "location_note": "Find us at Powerhouse Para, Sarada Pally, opposite Burdwan Dental College and Hospital. Morning and evening sessions make visits easy around work and college hours.",
+  "footer_about": "AIRA Multi-Speciality Dental Clinic, Powerhouse Para, Bardhaman — personalised, gentle, multi-speciality dental care opposite Burdwan Dental College and Hospital.",
+  "cta_title": "Your smile deserves a clear plan",
+  "cta_sub": "Call AIRA Dental Clinic, Bardhaman to discuss your treatment options in detail.",
+  "seo_title": "AIRA Multi-Speciality Dental Clinic, Bardhaman | Dr. MD Amdadul Hoque",
+  "seo_desc": "AIRA Multi-Speciality Dental Clinic at Powerhouse Para, Bardhaman — root canal, orthodontics, zirconia crowns and preventive dentistry by Dr. MD Amdadul Hoque. Call 098047 49484."
+ },
+ "reviews": [
+  {
+   "name": "Ayub A.",
+   "stars": 5,
+   "treatment": "Wisdom Tooth Extraction",
+   "text": "I visited AIRA Dental Clinic for wisdom tooth extraction, and Dr. Haque handled the entire procedure with exceptional skill and care. I would highly recommend Dr. Haque and AIRA Dental Clinic."
+  },
+  {
+   "name": "Anonymous",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "Excellent work done by Dr Amdadul Hoque. RCT done by him is awesome. I am fully satisfied by his work. He is humble and skilful."
+  },
+  {
+   "name": "Anonymous",
+   "stars": 5,
+   "treatment": "Tooth Extraction",
+   "text": "My grandma's extraction was done here without any pain. Dr A. Hoque is a very gentle person. We are satisfied with the treatment."
+  }
+ ],
+ "faqs": [
+  [
+   "Where exactly is AIRA Dental Clinic in Bardhaman?",
+   "At Dr Kaushik Lahiri's Skin Clinic, Frazer Avenue, Powerhouse Para, Sarada Pally — opposite Burdwan Dental College and Hospital, Bardhaman 713103."
+  ],
+  [
+   "What are the clinic timings?",
+   "Monday to Saturday, 10 AM–2 PM and 5:30–8:30 PM. Sunday, 10 AM–2 PM."
+  ],
+  [
+   "Who treats patients at AIRA?",
+   "Dr. MD Amdadul Hoque, BDS (WBUHS), MBA-PS (HHM), CU, leads clinical care at the clinic."
+  ],
+  [
+   "Which treatments does the clinic list?",
+   "Advanced dental care, root canal treatment, orthodontic treatment, zirconia crown and bridge work and preventive dentistry. Call to confirm any other treatment."
+  ],
+  [
+   "How do I book an appointment?",
+   "Call 098047 49484 during clinic hours to book your visit."
+  ],
+  [
+   "What will my treatment cost?",
+   "Costs depend on your case after examination. Please confirm the exact estimate on call or at your visit — no price is promised online."
+  ]
+ ]
+}
